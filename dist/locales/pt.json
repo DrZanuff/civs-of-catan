@@ -1,0 +1,51 @@
+{
+  "card": {
+    "intro": "Quando você tirar um 7, você poderá mover o ladrão/pirata",
+    "after": " depois: ",
+    "cost": {
+      "roads": "Estradas",
+      "boats": "Barcos",
+      "settlement": "Aldeia",
+      "city": "Cidade",
+      "developmentCard": "Cartas de desenvolvimento"
+    }
+  },
+  "civ": {
+    "european": "Europeus",
+    "egyptian": "Egípcios",
+    "african": "Africanos",
+    "japanese": "Japoneses",
+    "arabian": "Árabes",
+    "indian": "Indianos",
+    "babylonian": "Babilônios",
+    "roman": "Romanos",
+    "custom": "Personalizada",
+    "description": {
+      "european": "Pode mover o ladrão e o pirata duas vezes (pode ser no mesmo lugar) e pegar os recursos duas vezes. Pode mover o ladrão e o pirata para quaisquer locais. Se o ladrão ou o pirata se moverem, você pode roubar de um jogador que tenha uma estrutura em qualquer um dos locais.",
+      "egyptian": "Pode coletar um recurso de qualquer matéria-prima para cada aldeia ou cidade construída em um deserto.",
+      "african": "Pode mover uma ou duas de suas estradas existentes. Você pode deixar uma aldeia sem estrada, mas não pode deixar nenhuma estrada sem uma aldeia (conectada). Esta habilidade não se estende a barcos.",
+      "japanese": "Pode trocar qualquer quantidade do seu trigo por outros recursos a uma taxa de 1/2 (1 trigo = 2 minérios, 2 madeiras, 2 ovelhas ou 2 tijolos).",
+      "arabian": "Pode mover qualquer uma de suas aldeias para qualquer lugar legal (válido) na sua estrada.",
+      "indian": "Pode escolher qualquer número para produzir recursos para todos os jogadores que estiverem naqueles números.",
+      "babylonian": "Pode trocar quaisquer duas fichas de número de posições (rank) adjacentes.",
+      "roman": "Pode atacar a cidade ou aldeia de outro jogador se ela estiver no final de uma de suas estradas e você tiver os recursos para reconstruir aquela cidade ou aldeia.",
+      "custom": ""
+    }
+  },
+  "ui": {
+    "print": "Imprimir",
+    "export": "Exportar",
+    "newCard": "Nova carta",
+    "edit": "Editar",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "back": "Voltar",
+    "language": "Idioma",
+    "portuguese": "Português",
+    "english": "English",
+    "designCredits": "Design: Quentin Regnes & Eric Hibbeler",
+    "remove": "Remover",
+    "cardNotFound": "Carta não encontrada.",
+    "removeConfirm": "Remover esta carta?"
+  }
+}

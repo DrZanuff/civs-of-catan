@@ -1,0 +1,5 @@
+{"location":"PrintView.tsx:mount","message":"PrintView render state","data":{"isExport":true,"cardsLength":8,"hasState":true,"stateKeys":["exportPdf"]},"timestamp":1771090916098,"hypothesisId":"H1"}
+{"location":"PrintView.tsx:mount","message":"PrintView render state","data":{"isExport":true,"cardsLength":8,"hasState":true,"stateKeys":["exportPdf"]},"timestamp":1771090916099,"hypothesisId":"H1"}
+{"location":"PrintView.tsx:setTimeout-cb","message":"setTimeout callback running","data":{"hasRef":true},"timestamp":1771090916899,"hypothesisId":"H2,H5"}
+{"location":"PrintView.tsx:runExport-start","message":"runExport started","data":{"elementsCount":8,"hasRef":true},"timestamp":1771090916900,"hypothesisId":"H3"}
+{"location":"PrintView.tsx:before-save","message":"About to doc.save","data":{"cardCount":8},"timestamp":1771090918348,"hypothesisId":"H4"}

@@ -1,0 +1,51 @@
+{
+  "card": {
+    "intro": "When you roll a 7, you may move the robber/pirate",
+    "after": " then: ",
+    "cost": {
+      "roads": "Roads",
+      "boats": "Boats",
+      "settlement": "Settlement",
+      "city": "City",
+      "developmentCard": "Development cards"
+    }
+  },
+  "civ": {
+    "european": "European",
+    "egyptian": "Egyptian",
+    "african": "African",
+    "japanese": "Japanese",
+    "arabian": "Arabian",
+    "indian": "Indian",
+    "babylonian": "Babylonian",
+    "roman": "Roman",
+    "custom": "Custom",
+    "description": {
+      "european": "You may move the robber and pirate twice (can be the same location) and steal resources twice. You may move the robber and pirate to any locations. If the robber or pirate moves, you may steal from one player who has a structure on either location.",
+      "egyptian": "You may collect one of any raw material for each settlement or city built on a desert.",
+      "african": "You may move one or two of your existing roads. You may leave a settlement without any road, but you may not leave any road without a settlement. This ability does not extend to boats.",
+      "japanese": "You may trade any of your wheat for other resources at a 1/2 trade (1 wheat = 2 ore, 2 wood, 2 sheep or 2 brick).",
+      "arabian": "You may move any one settlement to any legal place on your road.",
+      "indian": "You may choose any one number to produce for every player on those numbers.",
+      "babylonian": "You may swap any two number chits of adjacent rank.",
+      "roman": "You may attack another player's city or settlement if it lies at the end of one of your roads and you have the resources to rebuild that city or settlement.",
+      "custom": ""
+    }
+  },
+  "ui": {
+    "print": "Print",
+    "export": "Export",
+    "newCard": "New card",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "language": "Language",
+    "portuguese": "Português",
+    "english": "English",
+    "designCredits": "Design: Quentin Regnes & Eric Hibbeler",
+    "remove": "Remove",
+    "cardNotFound": "Card not found.",
+    "removeConfirm": "Remove this card?"
+  }
+}
