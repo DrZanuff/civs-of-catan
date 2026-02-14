@@ -21,7 +21,7 @@
     "roman": "Romanos",
     "custom": "Personalizada",
     "description": {
-      "european": "Pode mover o ladrão e o pirata duas vezes (pode ser no mesmo lugar) e pegar os recursos duas vezes. Pode mover o ladrão e o pirata para quaisquer locais. Se o ladrão ou o pirata se moverem, você pode roubar de um jogador que tenha uma estrutura em qualquer um dos locais.",
+      "european": "Pode movê-los até 2 vezes (mesmo lugar vale) e roubar 2 vezes. Ao mover, rouba de um jogador com estrutura no local.",
       "egyptian": "Pode coletar um recurso de qualquer matéria-prima para cada aldeia ou cidade construída em um deserto.",
       "african": "Pode mover uma ou duas de suas estradas existentes. Você pode deixar uma aldeia sem estrada, mas não pode deixar nenhuma estrada sem uma aldeia (conectada). Esta habilidade não se estende a barcos.",
       "japanese": "Pode trocar qualquer quantidade do seu trigo por outros recursos a uma taxa de 1/2 (1 trigo = 2 minérios, 2 madeiras, 2 ovelhas ou 2 tijolos).",

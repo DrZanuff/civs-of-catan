@@ -21,7 +21,7 @@
     "roman": "Roman",
     "custom": "Custom",
     "description": {
-      "european": "You may move the robber and pirate twice (can be the same location) and steal resources twice. You may move the robber and pirate to any locations. If the robber or pirate moves, you may steal from one player who has a structure on either location.",
+      "european": "You may move them up to 2 times (same location allowed) and steal twice. When you move, steal from one player with a structure on that location.",
       "egyptian": "You may collect one of any raw material for each settlement or city built on a desert.",
       "african": "You may move one or two of your existing roads. You may leave a settlement without any road, but you may not leave any road without a settlement. This ability does not extend to boats.",
       "japanese": "You may trade any of your wheat for other resources at a 1/2 trade (1 wheat = 2 ore, 2 wood, 2 sheep or 2 brick).",
