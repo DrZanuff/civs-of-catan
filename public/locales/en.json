@@ -35,6 +35,9 @@
   "ui": {
     "print": "Print",
     "export": "Export",
+    "exportImages": "Export as images",
+    "exportingPdf": "Exporting PDF...",
+    "exportingImages": "Exporting images...",
     "newCard": "New card",
     "edit": "Edit",
     "save": "Save",

@@ -134,19 +134,27 @@ export function Card({ card, className = '', onClick }: CardProps) {
   )
 
   const frameClass =
-    'relative inline-block card-size flex flex-col bg-white border-2 border-white rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-catan-gold focus-visible:ring-offset-2 p-[2.5mm] box-border'
+    'relative inline-block card-size flex flex-col bg-[#f5f0e6] border-2 bg-[#f5f0e6] rounded-sm outline-none focus-visible:ring-2 focus-visible:ring-catan-gold focus-visible:ring-offset-2 p-[2.5mm] box-border'
 
-  const cornerMark =
-    'absolute w-[2.5mm] h-[2.5mm] flex items-center justify-center pointer-events-none text-gray-400 text-[3mm] leading-none font-light'
+  // const cornerMark =
+  //   'absolute w-[2.5mm] h-[2.5mm] flex items-center justify-center pointer-events-none text-gray-400 text-[2mm] leading-none font-light'
 
-  const corners = (
-    <>
-      <span className={`${cornerMark} left-0 top-0 -translate-x-1/2 -translate-y-1/2`} aria-hidden>+</span>
-      <span className={`${cornerMark} right-0 top-0 translate-x-1/2 -translate-y-1/2`} aria-hidden>+</span>
-      <span className={`${cornerMark} left-0 bottom-0 -translate-x-1/2 translate-y-1/2`} aria-hidden>+</span>
-      <span className={`${cornerMark} right-0 bottom-0 translate-x-1/2 translate-y-1/2`} aria-hidden>+</span>
-    </>
-  )
+  // const corners = (
+  //   <>
+  //     <span className={`${cornerMark} left-0 top-0`} aria-hidden>
+  //       +
+  //     </span>
+  //     <span className={`${cornerMark} right-0 top-0`} aria-hidden>
+  //       +
+  //     </span>
+  //     <span className={`${cornerMark} left-0 bottom-0`} aria-hidden>
+  //       +
+  //     </span>
+  //     <span className={`${cornerMark} right-0 bottom-0`} aria-hidden>
+  //       +
+  //     </span>
+  //   </>
+  // )
 
   if (onClick) {
     return (
@@ -156,7 +164,7 @@ export function Card({ card, className = '', onClick }: CardProps) {
         onClick={onClick}
         onKeyDown={handleKeyDown}
         className={`${frameClass} cursor-pointer hover:opacity-95 transition-opacity`}>
-        {corners}
+        {/* {corners} */}
         {content}
       </div>
     )
@@ -164,7 +172,7 @@ export function Card({ card, className = '', onClick }: CardProps) {
 
   return (
     <div className={frameClass} data-export-card>
-      {corners}
+      {/* {corners} */}
       {content}
     </div>
   )

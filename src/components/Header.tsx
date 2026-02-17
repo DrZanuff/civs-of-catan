@@ -4,9 +4,10 @@ import { useI18n } from '@/contexts/I18nContext'
 interface HeaderProps {
   onPrint?: () => void
   onExport?: () => void
+  onExportImages?: () => void
 }
 
-export function Header({ onPrint, onExport }: HeaderProps) {
+export function Header({ onPrint, onExport, onExportImages }: HeaderProps) {
   const { t, language, setLanguage } = useI18n()
 
   return (
@@ -38,6 +39,15 @@ export function Header({ onPrint, onExport }: HeaderProps) {
               className="px-3 py-1 rounded bg-stone-600 hover:bg-stone-500"
             >
               {t('ui.export')}
+            </button>
+          )}
+          {onExportImages && (
+            <button
+              type="button"
+              onClick={onExportImages}
+              className="px-3 py-1 rounded bg-stone-600 hover:bg-stone-500"
+            >
+              {t('ui.exportImages')}
             </button>
           )}
           <div className="flex items-center gap-1">

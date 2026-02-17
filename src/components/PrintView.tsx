@@ -2,7 +2,9 @@ import { useEffect, useRef } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
 import html2canvas from 'html2canvas'
 import { jsPDF } from 'jspdf'
+import JSZip from 'jszip'
 import type { Civilization } from '@/types/card'
+import { useI18n } from '@/contexts/I18nContext'
 import { Card } from './Card'
 
 const CARDS_PER_PAGE = 9
@@ -16,11 +18,13 @@ interface PrintViewProps {
 }
 
 export function PrintView({ cards }: PrintViewProps) {
+  const { t } = useI18n()
   const navigate = useNavigate()
   const location = useLocation()
   const containerRef = useRef<HTMLDivElement>(null)
   const exportTriggered = useRef(false)
   const isExport = location.state?.exportPdf === true
+  const isExportImages = location.state?.exportImages === true
 
   useEffect(() => {
     if (!isExport || !containerRef.current || cards.length === 0) return
@@ -69,12 +73,57 @@ export function PrintView({ cards }: PrintViewProps) {
     return () => clearTimeout(timer)
   }, [isExport, cards, navigate])
 
+  useEffect(() => {
+    if (!isExportImages || !containerRef.current || cards.length === 0) return
+
+    const runExportImages = async () => {
+      if (exportTriggered.current) return
+      exportTriggered.current = true
+      const elements = containerRef.current?.querySelectorAll<HTMLElement>('[data-export-card]')
+      if (!elements?.length) {
+        navigate('/')
+        return
+      }
+
+      const html2canvasOpts = {
+        scale: 2,
+        useCORS: true,
+        allowTaint: true,
+        backgroundColor: null,
+        logging: false,
+      }
+
+      const zip = new JSZip()
+
+      for (let i = 0; i < elements.length; i++) {
+        const el = elements[i]
+        const card = cards[i]
+        const canvas = await html2canvas(el, html2canvasOpts)
+        const dataUrl = canvas.toDataURL('image/png')
+        const base64 = dataUrl.replace(/^data:image\/png;base64,/, '')
+        zip.file(`catan-carta-${card.id}.png`, base64, { base64: true })
+      }
+
+      const blob = await zip.generateAsync({ type: 'blob' })
+      const link = document.createElement('a')
+      link.href = URL.createObjectURL(blob)
+      link.download = 'catan-cartas.zip'
+      link.click()
+      URL.revokeObjectURL(link.href)
+
+      navigate('/')
+    }
+
+    const timer = setTimeout(runExportImages, 800)
+    return () => clearTimeout(timer)
+  }, [isExportImages, cards, navigate])
+
   const pages = []
   for (let i = 0; i < cards.length; i += CARDS_PER_PAGE) {
     pages.push(cards.slice(i, i + CARDS_PER_PAGE))
   }
 
-  if (isExport && cards.length === 0) {
+  if ((isExport || isExportImages) && cards.length === 0) {
     return (
       <div className="p-8 text-center">
         <p>Nenhuma carta para exportar.</p>
@@ -87,9 +136,11 @@ export function PrintView({ cards }: PrintViewProps) {
 
   return (
     <div className="print-view" ref={containerRef}>
-      {isExport && (
+      {(isExport || isExportImages) && (
         <div className="print:hidden fixed inset-0 bg-stone-900/80 flex items-center justify-center z-20">
-          <p className="text-white text-lg">Exportando PDF...</p>
+          <p className="text-white text-lg">
+            {isExportImages ? t('ui.exportingImages') : t('ui.exportingPdf')}
+          </p>
         </div>
       )}
       <div className="print:hidden fixed top-4 right-4 flex gap-2 z-10">
